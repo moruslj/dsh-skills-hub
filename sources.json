@@ -1,0 +1,620 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-21T01:34:44.513Z",
+  "sources": [
+    {
+      "key": "superpowers",
+      "repo": "obra/superpowers",
+      "ref": "main",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/brainstorming",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/diagnosing-superpowers",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/dispatching-parallel-agents",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/executing-plans",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/finishing-a-development-branch",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/receiving-code-review",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/requesting-code-review",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/subagent-driven-development",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/systematic-debugging",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/test-driven-development",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/using-git-worktrees",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/using-superpowers",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/verification-before-completion",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/writing-plans",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/writing-skills",
+          "category": "engineering"
+        }
+      ]
+    },
+    {
+      "key": "addyosmani",
+      "repo": "addyosmani/agent-skills",
+      "ref": "main",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/accessibility-engineering",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/api-and-interface-design",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/browser-testing-with-devtools",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ci-cd-and-automation",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/code-review-and-quality",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/code-simplification",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/constraint-driven-development",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/context-engineering",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/debugging-and-error-recovery",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/deprecation-and-migration",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/documentation-and-adrs",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/doubt-driven-development",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/frontend-ui-engineering",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/git-workflow-and-versioning",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/idea-refine",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/incremental-implementation",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/interview-me",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/observability-and-instrumentation",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/performance-optimization",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/planning-and-task-breakdown",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/security-and-hardening",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/shipping-and-launch",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/source-driven-development",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/spec-driven-development",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/using-agent-skills",
+          "category": "engineering"
+        }
+      ]
+    },
+    {
+      "key": "mattpocock",
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/engineering/ask-matt",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/code-review",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/codebase-design",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/diagnosing-bugs",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/domain-modeling",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/grill-with-docs",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/implement",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/implement-spec",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/improve-codebase-architecture",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/pr",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/prototype",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/research",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/retro",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/setup-matt-pocock-skills",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/tdd",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/to-spec",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/to-tickets",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/triage",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/wayfinder",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/engineering/wizard",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/productivity/grill-me",
+          "category": "productivity"
+        },
+        {
+          "path": "skills/productivity/grilling",
+          "category": "productivity"
+        },
+        {
+          "path": "skills/productivity/handoff",
+          "category": "productivity"
+        },
+        {
+          "path": "skills/productivity/teach",
+          "category": "productivity"
+        },
+        {
+          "path": "skills/productivity/to-questionnaire",
+          "category": "productivity"
+        },
+        {
+          "path": "skills/productivity/wait-what",
+          "category": "productivity"
+        },
+        {
+          "path": "skills/productivity/writing-for-agents",
+          "category": "productivity"
+        }
+      ]
+    },
+    {
+      "key": "marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "ref": "main",
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/ab-testing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/ad-creative",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/ads",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/ai-seo",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/analytics",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/aso",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/attribution",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/churn-prevention",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/co-marketing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/cold-email",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/community-marketing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/competitor-profiling",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/competitors",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/content-strategy",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/conversion-tracking",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/copy-editing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/copywriting",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/cro",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/customer-research",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/directory-submissions",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/emails",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/events",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/free-tools",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/image",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/influencer-marketing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/launch",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/lead-magnets",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/link-building",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/marketing-council",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/marketing-ideas",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/marketing-loops",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/marketing-plan",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/marketing-psychology",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/offers",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/onboarding",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/paywalls",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/popups",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/pricing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/product-marketing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/programmatic-seo",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/prospecting",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/public-relations",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/referrals",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/reverse-engineer-marketing",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/revops",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/sales-enablement",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/schema",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/seo-audit",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/signup",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/site-architecture",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/sms",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/social",
+          "category": "marketing"
+        },
+        {
+          "path": "skills/video",
+          "category": "marketing"
+        }
+      ]
+    },
+    {
+      "key": "hallmark",
+      "repo": "Nutlope/hallmark",
+      "ref": "main",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/hallmark",
+          "category": "design"
+        }
+      ]
+    },
+    {
+      "key": "humanizer",
+      "repo": "blader/humanizer",
+      "ref": "main",
+      "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/humanizer",
+          "category": "productivity"
+        }
+      ]
+    },
+    {
+      "key": "ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "ref": "main",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/ponytail",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ponytail-audit",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ponytail-debt",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ponytail-gain",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ponytail-help",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ponytail-review",
+          "category": "engineering"
+        },
+        {
+          "path": "skills/ponytail-task-to-pr",
+          "category": "engineering"
+        }
+      ]
+    },
+    {
+      "key": "security-audit",
+      "repo": "cloudflare/security-audit-skill",
+      "ref": "main",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/security-audit",
+          "category": "security"
+        }
+      ]
+    },
+    {
+      "key": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "ref": "main",
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "items": [
+        {
+          "path": "skills/taste-copywriting",
+          "category": "design"
+        }
+      ]
+    }
+  ]
+}
